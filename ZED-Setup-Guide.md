@@ -24,3 +24,4 @@ This page guides you through the setting up of ZED Stereo Camera.
 3. **Install the ZED ROS Wrapper:**
 
      a. Follow the instructions [here](http://wiki.ros.org/zed-ros-wrapper) and get ZED ROS Wrapper running.
+     b. Make sure the video runs at HD720p@60fps at least.
